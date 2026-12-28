@@ -8,6 +8,6 @@ gem "pry"
 gem "rake"
 gem "rspec"
 gem "standard"
-gem "sqlite3", "~> 2.10"
+gem "sqlite3", "~> 2.11"
 
 gem "openssl"
